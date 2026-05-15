@@ -1,0 +1,6 @@
+@BookstoreAdoNet_HostAddress = http://localhost:5125
+
+GET {{BookstoreAdoNet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
